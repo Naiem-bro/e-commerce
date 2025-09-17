@@ -1,0 +1,15 @@
+.pink-bg{
+    background-color: #F7E9EC;
+    border-radius: 20px;
+    margin-top: 20px;
+
+}
+.btn{
+    background-color: #FF6F91;
+    border: none;
+    border-radius: 15px;
+}
+.price{
+    color: #FF6F91;
+    font-size: 2.5rem;
+}
